@@ -1,8 +1,7 @@
-List of Features
-* First
+This page describes the basic usage and relevant parameters of our three main tools: `Shipwreck Segmentation Widget`, `Model Thresholding Widget`, and `Non-maximum Suppression (NMS) Widget`.
 
 
-# Shipwreck Segmentation
+# Shipwreck Segmentation Widget
 The first, and main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
 
 ![view1](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/98175072-2113-4599-96e1-c46973d98025)
@@ -49,6 +48,12 @@ First, select the output file destination. Ensure that the output file is unique
 
 ### Step 6: Hit OK to Begin Inference
 
-# Output Prediction Thresholding
+# Model Prediction Thresholding Widget
+A useful "debugging" tool that we provide gives the ability to take in raw model segmentation output (as a numpy array) and output a final segmentation image by using different thresholding values. To access this tool, click `Raster` -> `Shipwreck Seeker Menu` -> `Threshold Model Output`. 
+
+![thresholding_widget](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/ff93e378-2cf8-4df5-9782-f982cf3267f0)
+
+
+
 
 # Non-maximum Suppression (NMS)
