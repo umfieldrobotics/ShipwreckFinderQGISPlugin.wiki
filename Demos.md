@@ -7,3 +7,6 @@ https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/8b0
 
 
 # Thresholding Debugging
+
+https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/18fca00a-8d54-4d2d-9ac3-1d715c5ab65a
+
