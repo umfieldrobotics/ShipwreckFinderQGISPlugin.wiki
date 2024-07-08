@@ -27,6 +27,12 @@ The clipping extent specifies the section of the raster to pass to the model to 
 2. `Use Layer Extent` - Will clip the raster to the bounds of any specified layer. If you select the same layer, it will simply input the whole raster layer to the model. 
 3. `Select Extent on Canvas` - Will open the main window and the user can click-and-drag to select a bounding region 
 
+### Step 4: Modify Advanced Parameters
+Expand the drop-down to gain access to more advanced parameters. 
+
+**Here we Are**
+
+
 
 # Output Prediction Thresholding
 
