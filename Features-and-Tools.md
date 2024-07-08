@@ -28,10 +28,21 @@ The clipping extent specifies the section of the raster to pass to the model to 
 3. `Select Extent on Canvas` - Will open the main window and the user can click-and-drag to select a bounding region 
 
 ### Step 4: Modify Advanced Parameters
-Expand the drop-down to gain access to more advanced parameters. 
+Expand the drop-down to gain access to more advanced parameters. There are three categories of advanced parameters that are explained in detail below: 
 
-**Here we Are**
+**GPU Parameters**
 
+These specify GPU settings via PyTorch that can speed up model inference times. If your computer has a PyTorch-compatable GPU, it should be listed in the dropdown. 
+
+**Thresholding Parameters**
+
+These parameters specify the "confidence threshold" of the model classifying pixels as archeological objects of interest (displayed as red) or background (displayed as blue). 
+
+**Image Patches Overlap Parameters**
+
+As a bit of background, the _Shipwreck Seeker_ UNet model takes as input 501x501x3 images patches of multibeam sonar imagery. To allow this model to run on raster data larger than 501x501 pixels we chop up the input raster into many chunks square image chunks, pass each of them through the model to generate predictions, and recombine the predictions at the end of processing. A common way of ensuring that transitions between each chunk in the final image is smooth is to have chunks overlap and apply some gaussian smoothing. 
+
+This final set of parameters specifies the amount of overlap between each chunk. The more overlap, the smoother (and less error prone) the final image will appear. However, more overlap increases the amount of total chunks and drastically may increase runtime. 
 
 
 # Output Prediction Thresholding
