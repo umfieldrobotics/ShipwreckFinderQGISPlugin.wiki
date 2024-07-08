@@ -53,6 +53,11 @@ A useful "debugging" tool that we provide gives the ability to take in raw model
 
 ![thresholding_widget](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/ff93e378-2cf8-4df5-9782-f982cf3267f0)
 
+### Step 1: Select a Valid Shipwreck Segmentation Numpy Data Product
+
+### Step 2: Specify a Valid Output Path
+
+### Step 3: Modify the `Threshold` Value To Produce Image  
 
 
 
