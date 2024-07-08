@@ -50,7 +50,7 @@ pip3 install -r requirements.txt
 python3 create_plugin.py
 ```
 
-This should create a tar.gz file in the `./dist` folder. To load the plugin, go to `Plugins` -> `Manage and Install Plugins...` -> `Install from ZIP` and input the file that was just created. Then go to the  `Installed` tab, and toggle the `Shipwreck Seeker Plugin` off and on to activate it. 
+This should create a tar.gz file in the `<repository_root>/dist` folder. To load the plugin, open QGIS and go to `Plugins` -> `Manage and Install Plugins...` -> `Install from ZIP` and input the file that was just created. Then go to the  `Installed` tab, and toggle the `Shipwreck Seeker Plugin` off and on to activate it. 
 
 ## Usage
 To use the plugin, go to `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`.
