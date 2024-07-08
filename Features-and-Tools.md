@@ -44,6 +44,10 @@ As a bit of background, the _Shipwreck Seeker_ UNet model takes as input 501x501
 
 This final set of parameters specifies the amount of overlap between each chunk. The more overlap, the smoother (and less error prone) the final image will appear. However, more overlap increases the amount of total chunks and drastically may increase runtime. 
 
+### Step 5: Specify Output Options
+First, select the output file destination. Ensure that the output file is unique. The user also has the option to output the prediction numpy array (without thresholding) and the option to open the generated segmented GeoTiff in QGIS directly after inference.   
+
+### Step 6: Hit OK to Begin Inference
 
 # Output Prediction Thresholding
 
