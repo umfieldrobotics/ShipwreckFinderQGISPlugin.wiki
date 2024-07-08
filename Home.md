@@ -3,5 +3,6 @@ Welcome to the ShipwreckSeekerQGISPlugin Wiki Page!
 
 This [QGIS](https://www.qgis.org/en/site/) plugin finds shipwrecks from multibeam sonar data. The main objective of this project is to utilize machine learning methods to automatically process large multibeam sonar datasets to detect and segment archaeological sites of interest. 
 
-## Pages:
- 
+* [Getting Started](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Getting-Started)
+* [Features and Tools](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Features-and-Tools)
+* [Demos](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Demos)
