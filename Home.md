@@ -8,3 +8,4 @@ This [QGIS](https://www.qgis.org/en/site/) plugin finds shipwrecks from multibea
 * [Getting Started](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Getting-Started)
 * [Features and Tools](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Features-and-Tools)
 * [Demos](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Demos)
+* [Misc](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/wiki/Misc)
