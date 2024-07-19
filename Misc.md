@@ -1,0 +1,2 @@
+# Uploading a Variable Resolution Bag File
+Take this survey for example from [NOAA](https://www.ngdc.noaa.gov/nos/H12001-H14000/H12527.html). Download the Variable Resolution (VR) BAG file and load it into QGIS. Do this by going to `Layer` -> `Add Layer` -> `Add Raster Layer`. Set the downoaded VR bag file to `dataset` and set the `Mode` to `INTERPOLATED`.
