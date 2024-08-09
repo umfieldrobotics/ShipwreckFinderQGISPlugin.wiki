@@ -41,6 +41,9 @@ After running this widget, the output file can be viewed in QGIS and should have
 
 The main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
 
+<details>
+  <summary><b>Usage Description</b></summary>
+
 ![view1](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/98175072-2113-4599-96e1-c46973d98025)
 
 To use the _Shipwreck Seeker_, walk through the diagram in order. 
@@ -79,12 +82,18 @@ First, select the output file destination. Ensure that the output file is unique
 
 ### Step 6: Hit OK to Begin Inference
 
+</details>
+
 # Model Prediction Thresholding Widget
 
 ![thre](https://github.com/user-attachments/assets/58c34171-71a6-43b5-b90d-e216ceb5f12d)
 
 
 A useful "debugging" tool that we provide gives the ability to take in raw model segmentation output (as a numpy array) and output a final segmentation image by using different thresholding values. To access this tool, click `Raster` -> `Shipwreck Seeker Menu` -> `Threshold Model Output`. 
+
+<details>
+  <summary><b>Usage Description</b></summary>
+
 ![thresholding_widget](https://github.com/user-attachments/assets/c114349a-000e-4741-9800-1afb94d675e7)
 
 
@@ -95,8 +104,13 @@ A useful "debugging" tool that we provide gives the ability to take in raw model
 
 ### Step 3: Modify the `Threshold` Value To Produce Image  
 
-
+</details>
 
 # Bounding Box Extraction
 
 ![bbox](https://github.com/user-attachments/assets/f22a5ea8-1676-4504-9ef8-612f8f4c5715)
+
+<details>
+  <summary><b>Usage Description</b></summary>
+
+</details>
