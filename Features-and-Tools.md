@@ -100,9 +100,9 @@ A useful "debugging" tool that we provide gives the ability to take in raw model
 
 ### Step 1: Select a Valid Shipwreck Segmentation Numpy Data Product and Initial Tiff Segmentation
 
-### Step 2: Specify a Valid Output Path
+### Step 2: Preview the Image
 
-### Step 3: Modify the `Threshold` Value To Produce Image  
+### Step 3: Specify output tiff file and open result in QGIS
 
 </details>
 
@@ -110,7 +110,14 @@ A useful "debugging" tool that we provide gives the ability to take in raw model
 
 ![bbox](https://github.com/user-attachments/assets/f22a5ea8-1676-4504-9ef8-612f8f4c5715)
 
+A simple widget that operates in a semgneted raster and outputs bounding boxes as Vector Layer Polygons in QGIS.
+
 <details>
   <summary><b>Usage Description</b></summary>
+
+![bbox_widget](https://github.com/user-attachments/assets/8fd1c5d3-0651-4bfc-82f5-05143589246f)
+
+
+
 
 </details>
