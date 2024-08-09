@@ -85,10 +85,11 @@ First, select the output file destination. Ensure that the output file is unique
 
 
 A useful "debugging" tool that we provide gives the ability to take in raw model segmentation output (as a numpy array) and output a final segmentation image by using different thresholding values. To access this tool, click `Raster` -> `Shipwreck Seeker Menu` -> `Threshold Model Output`. 
+![thresholding_widget](https://github.com/user-attachments/assets/c114349a-000e-4741-9800-1afb94d675e7)
 
-![thresholding_widget](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/ff93e378-2cf8-4df5-9782-f982cf3267f0)
 
-### Step 1: Select a Valid Shipwreck Segmentation Numpy Data Product
+
+### Step 1: Select a Valid Shipwreck Segmentation Numpy Data Product and Initial Tiff Segmentation
 
 ### Step 2: Specify a Valid Output Path
 
