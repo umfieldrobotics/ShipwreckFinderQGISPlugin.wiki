@@ -1,6 +1,9 @@
-This page describes the basic usage and relevant parameters of our three main tools: `Shipwreck Segmentation Widget`, `Model Thresholding Widget`, and `Non-maximum Suppression (NMS) Widget`.
+This page describes the basic usage and relevant parameters of our three main tools: `Data Preprocessing Widget`, `Shipwreck Segmentation Widget`, `Model Thresholding Widget`, and `Non-maximum Suppression (NMS) Widget`.
 
 # Data Collection & Preprocessing Widget
+
+![Prep](https://github.com/user-attachments/assets/38f23f5c-2abf-42cd-b455-87aee3b32524)
+
 To properly preprocess your input bathymetry data for the segmentation algorithm please following the corresponding instructions.
 
 <details>
@@ -32,6 +35,10 @@ After running this widget, the output file can be viewed in QGIS and should have
 
 
 # Shipwreck Segmentation Widget
+
+![seek](https://github.com/user-attachments/assets/157d9eb8-4d25-4790-9ccd-33eb07b5a157)
+
+
 The main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
 
 ![view1](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/98175072-2113-4599-96e1-c46973d98025)
@@ -73,6 +80,10 @@ First, select the output file destination. Ensure that the output file is unique
 ### Step 6: Hit OK to Begin Inference
 
 # Model Prediction Thresholding Widget
+
+![thre](https://github.com/user-attachments/assets/58c34171-71a6-43b5-b90d-e216ceb5f12d)
+
+
 A useful "debugging" tool that we provide gives the ability to take in raw model segmentation output (as a numpy array) and output a final segmentation image by using different thresholding values. To access this tool, click `Raster` -> `Shipwreck Seeker Menu` -> `Threshold Model Output`. 
 
 ![thresholding_widget](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/ff93e378-2cf8-4df5-9782-f982cf3267f0)
@@ -85,4 +96,6 @@ A useful "debugging" tool that we provide gives the ability to take in raw model
 
 
 
-# Non-maximum Suppression (NMS)
+# Bounding Box Extraction
+
+![bbox](https://github.com/user-attachments/assets/f22a5ea8-1676-4504-9ef8-612f8f4c5715)
