@@ -39,13 +39,7 @@ The main tool of this plugin provides the ability to process various raster laye
 To use the _Shipwreck Seeker_, walk through the diagram in order. 
 
 ### Step 1: Create a Valid GeoTiff Raster Layer
-_Shipwreck Seeker_ requires the input raster layer to be a GeoTiff format and contain Red, Green, and Blue channels (see the _Mesa_ layer on the left side of the figure). If the desired raster layer has a different number of channels or is a different format do the following:
-* Right-click on the raster layer and select `Export` -> `Save As`
-* Select the output mode to be `Rendered Image` and enter a new file name
-* Ensure that the Format is `GeoTiff`
-* Select `OK` in the bottom right and use the newly created Raster Layer instead of the original as an input to _Shipwreck Seeker_
-
-Finally, ensure that the GeoTiff is associated with a valid Coordinate Reference System (CRS) by right clicking on the layer and inspecting the `Layer CRS` category
+_Shipwreck Seeker_ requires the input raster layer to be a GeoTiff format and contain Red, Green, and Blue channels (see the _Mesa_ layer on the left side of the figure). If the desired raster layer has a different number of channels please revisit the above section.
 
 ### Step 2: Select a GeoTiff Raster Layer
 
