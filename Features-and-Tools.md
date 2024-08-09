@@ -1,9 +1,36 @@
 This page describes the basic usage and relevant parameters of our three main tools: `Shipwreck Segmentation Widget`, `Model Thresholding Widget`, and `Non-maximum Suppression (NMS) Widget`.
 
 # Data Collection & Preprocessing Widget
-_Shipwreck Seeker_ requires the input raster layer to be a GeoTiff format and contain Red, Green, and Blue channels (see the _Mesa_ layer on the left side of the image below).
+To properly preprocess your input bathymetry data for the segmentation algorithm please following the corresponding instructions.
 
-## Using Geotiff Files
+<details>
+  <summary><b>I am working with a raw GeoTiff File</b></summary>
+  
+_Shipwreck Seeker_ requires the input raster layer to be a GeoTiff format and contain Red, Green, and Blue channels (see the _Mesa_ layer on the left side of the figure). If the desired raster layer has a different number of channels or is a different format do the following:
+* Right-click on the raster layer and select `Export` -> `Save As`
+* Select the output mode to be `Rendered Image` and enter a new file name
+* Ensure that the Format is `GeoTiff`
+* Select `OK` in the bottom right and use the newly created Raster Layer instead of the original as an input to _Shipwreck Seeker_
+
+Finally, ensure that the GeoTiff is associated with a valid Coordinate Reference System (CRS) by right clicking on the layer and inspecting the `Layer CRS` category
+</details>
+
+<details>
+  <summary><b>I am working with a Variable Resolution *.BAG File</b></summary>
+  
+  The first important step with VR *.BAG files is to make sure that they are loaded in to QGIS properly. Select `Layer` -> `Add Layer` -> `Add Raster Layer` to open the loading widget. Select your BAG file. Then, set the `MODE` to `INTERPOLATED`. This should render the raster layer at the highest resolution possible. 
+
+Typically, this process ends up with a high resolution Raster image with two bands: 1) Elevation, and 2) Uncertainty. To convert this raster format into an image format that the algorithm can process, we need to use the Preprocessing Widget located under `Raster` -> `Shipwreck Seeker Menu` -> `Preprocess Raster Layer`. 
+
+![preprocess](https://github.com/user-attachments/assets/f44dc664-dbf5-48d1-9630-1bddca28dd02)\
+
+Use this widget to select the Raster that you would like to preprocess and select a local mean and infill radius for the preprocessed image. This algorithm works by taking local means and std devations in the neighborhood of pixels, and highlights pixels with values with elevation values further from the mean. This gives the nice property of "coloring" the image in a consistent way across the entire raster, even if the average depth gradually changes. 
+
+After running this widget, the output file can be viewed in QGIS and should have three color channels: Red, Green, and Blue!
+
+</details>
+
+
 
 ## Using Variable Resolution BAG Files (recommended)
 
