@@ -1,8 +1,15 @@
 This page describes the basic usage and relevant parameters of our three main tools: `Shipwreck Segmentation Widget`, `Model Thresholding Widget`, and `Non-maximum Suppression (NMS) Widget`.
 
+# Data Collection & Preprocessing Widget
+_Shipwreck Seeker_ requires the input raster layer to be a GeoTiff format and contain Red, Green, and Blue channels (see the _Mesa_ layer on the left side of the image below).
+
+## Using Geotiff Files
+
+## Using Variable Resolution BAG Files (recommended)
+
 
 # Shipwreck Segmentation Widget
-The first, and main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
+The main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
 
 ![view1](https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/98175072-2113-4599-96e1-c46973d98025)
 
