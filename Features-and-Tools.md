@@ -31,10 +31,6 @@ After running this widget, the output file can be viewed in QGIS and should have
 </details>
 
 
-
-## Using Variable Resolution BAG Files (recommended)
-
-
 # Shipwreck Segmentation Widget
 The main tool of this plugin provides the ability to process various raster layers in QGIS using a pytorch model. After installing the plugin access the main widget by clicking `Raster` -> `Shipwreck Seeker Menu` -> `Shipwreck Seeker`. 
 
