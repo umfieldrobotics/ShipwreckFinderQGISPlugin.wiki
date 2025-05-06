@@ -46,7 +46,7 @@ pip3 install -r requirements.txt
 ```bash
 pip install PyQt5
 ```
-Make sure PyQt5 is installed
+Make sure PyQt5 is installed.
 
 ```bash
 python3 create_plugin.py
