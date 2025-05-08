@@ -46,7 +46,8 @@ pip3 install -r requirements.txt
 ```bash
 pip install PyQt5
 ```
-Make sure PyQt5 is installed.
+Make sure PyQt5 is installed if on Linux.
+run conda install -c conda-forge scipy if on Mac
 
 ```bash
 python3 create_plugin.py
