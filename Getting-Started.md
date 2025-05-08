@@ -45,7 +45,7 @@ pip3 install -r requirements.txt
 ## Build the Plugin
 ```bash
 On Linux: pip install PyQt5
-On Mac: run conda install -c conda-forge scipy
+On Mac: conda install -c conda-forge scipy
 ```
 Make sure PyQt5 is installed if on Linux. 
 
