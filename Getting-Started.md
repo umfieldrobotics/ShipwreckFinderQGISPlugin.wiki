@@ -43,11 +43,15 @@ pip3 install -r requirements.txt
 ```
 
 ## Build the Plugin
+
+Make sure PyQt5 is installed if on Linux and scipy is installed if on Mac.
+
 ```bash
 On Linux: pip install PyQt5
 On Mac: conda install -c conda-forge scipy
 ```
-Make sure PyQt5 is installed if on Linux. 
+
+Run the create script.
 
 ```bash
 python3 create_plugin.py
