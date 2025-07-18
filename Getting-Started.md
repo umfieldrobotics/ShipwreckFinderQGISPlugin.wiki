@@ -12,7 +12,7 @@ conda install -c conda-forge qgis
 ```
 3. Clone this repository
 ```bash
-git clone git@github.com:umfieldrobotics/ShipwreckSeekerQGISPlugin.git
+git clone git@github.com:umfieldrobotics/ShipwreckFinderQGISPlugin.git
 ```
 3. Install requirements
 ```bash
