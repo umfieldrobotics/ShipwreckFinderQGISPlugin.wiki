@@ -10,3 +10,9 @@ https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/8b0
 
 https://github.com/umfieldrobotics/ShipwreckSeekerQGISPlugin/assets/54146662/18fca00a-8d54-4d2d-9ac3-1d715c5ab65a
 
+# Train a model on bathymetric data
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/umfieldrobotics/shipwreck_finder_demo/blob/main/shipwreck_demo_oceans25.ipynb)
+
+We have a demo on how to train a segmentation model on Google Colab.
+
