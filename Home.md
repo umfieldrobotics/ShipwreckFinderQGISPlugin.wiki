@@ -10,5 +10,4 @@ If you're experiencing a bug, or would like some kind of improvement, feel free 
 
 **Table of Contents**
 * [Getting Started](https://github.com/umfieldrobotics/ShipwreckFinderQGISPlugin/wiki/Getting-Started)
-* [Demos](https://github.com/umfieldrobotics/ShipwreckFinderQGISPlugin/wiki/Demos)
 * [Misc](https://github.com/umfieldrobotics/ShipwreckFinderQGISPlugin/wiki/Misc)
